@@ -12,7 +12,7 @@ I use AI tools to automate routine tasks: generating code drafts and queries, op
 
 I've completed a professional retraining program in BI analytics. My portfolio includes projects ranging from product analytics to management dashboards.  
 
-A certificate of completion is available in the repository.  
+The repository contains certificates of course completion. 
 
 ---
 
@@ -61,8 +61,14 @@ Portfolio repositories are available in this profile.
 
 ## Education
 
-Professional Retraining - BI Analyst  
-Netology, 2025-2026  
+Professional Retraining – BI Analyst  
+Netology, 2025–2026  
+
+Advanced Professional Training – Python for Data Analysis  
+Netology, 2026  
+
+Advanced Professional Training – Excel: From Basics to Data Analysis + Neural Networks for Data Analysis  
+Netology, 2026  
 
 ---
 
